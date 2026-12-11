@@ -5,6 +5,18 @@ This project analyzes 2014–2017 retail order data from the SuperStore dataset 
 **Download the Excel dashboard:** [Superstore Sales Performance Dashboard](dashboard/Superstore%20Sales%20Performance%20Dashboard.xlsb)
 
 
+## Contents 
+- [SuperStore Sales Performance Analysis](#superstore-sales-performance-analysis)
+  - [Contents](#contents)
+  - [Business Problem](#business-problem)
+  - [Objectives](#objectives)
+  - [Data and Tools](#data-and-tools)
+  - [Analytical Workflow](#analytical-workflow)
+  - [Final Project Outputs](#final-project-outputs)
+  - [Key Findings](#key-findings)
+  - [Recommendations](#recommendations)
+
+
 ## Business Problem
 
 SuperStore management needs clear visibility into what drives revenue, which products and customers generate value, and where shipping delays or product returns create operational risk. This analysis supports leadership decisions on pricing, discounting, customer retention, and fulfillment operations.
